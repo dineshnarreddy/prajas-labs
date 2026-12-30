@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get GovStep on Google Play</title>
+<style>
+  :root { --bg:#c2410c; --card:#ffffff; --ink:#1f1a17; --muted:#6b5f57; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100dvh; display:flex; align-items:center; justify-content:center;
+         background:linear-gradient(160deg,#ea6a0a,#c2410c); font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); }
+  main { background:var(--card); border-radius:18px; padding:28px 24px; width:min(92vw,420px); text-align:center; box-shadow:0 10px 30px rgba(0,0,0,.2); }
+  h1 { margin:0 0 6px; font-size:1.6rem; }
+  p { margin:0 0 18px; color:var(--muted); line-height:1.5; }
+  a.btn { display:block; background:#111; color:#fff; text-decoration:none; font-weight:600; font-size:1.1rem;
+          padding:16px; border-radius:12px; min-height:48px; }
+  a.btn:focus-visible { outline:3px solid #ea6a0a; outline-offset:3px; }
+  a.alt { display:inline-block; margin-top:14px; color:var(--muted); font-size:.95rem; }
+  small { display:block; margin-top:18px; color:var(--muted); font-size:.8rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>GovStep</h1>
+  <p>Daily government jobs and free mock tests. Free Android app.</p>
+  <a class="btn" id="open" href="intent://details?id=com.govstep.jobs#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.govstep.jobs;end">Open in Google Play</a>
+  <a class="alt" href="https://play.google.com/store/apps/details?id=com.govstep.jobs" target="_blank" rel="noopener">Button not working? Open the Play Store page</a>
+  <small>If you are inside Instagram, tap ⋮ (top right) and choose "Open in external browser".<br>Independent app, not a government website.</small>
+</main>
+<script>
+  // On Android, try to open the Play Store app straight away.
+  if (/Android/i.test(navigator.userAgent)) {
+    setTimeout(function () { window.location.href = document.getElementById('open').href; }, 300);
+  }
+</script>
+</body>
+</html>
